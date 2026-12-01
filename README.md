@@ -18,7 +18,11 @@ Weather Dashboard is a modern weather application that provides real-time weathe
 Designed with a clean dark interface, responsive layouts, and reusable components, the application combines functionality, performance, and a visually engaging experience.
 
 ---
+## 📸 Preview
 
+<p align="center">
+  <img src="./img/mycurrentlocation.png" alt="Weather Dashboard Preview" width="100%" />
+</p>
 ## 🚀 Features
 
 ### 🌤️ Real-Time Weather
