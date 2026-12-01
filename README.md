@@ -20,10 +20,12 @@ Designed with a clean dark interface, responsive layouts, and reusable component
 ---
 ## 📸 Preview
 
-<p>
-  <img src="./img/mycurrentlocation.png" alt="Weather Dashboard Preview" width="50%" />
-  <img src="./img/paris2.png" alt="Weather Dashboard Preview" width="50%" />
-  <img src="./img/lonfi.png" alt="Weather Dashboard Preview" width="50%" />
+<p align="center">
+  <img src="./img/mycurrentlocation.png" width="30%" />
+  &nbsp;
+  <img src="./img/paris2.png" width="30%" />
+  &nbsp;
+  <img src="./img/lonfi.png" width="30%" />
 </p>
 ## 🚀 Features
 
