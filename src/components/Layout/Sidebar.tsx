@@ -46,9 +46,9 @@ export const Sidebar = memo(function Sidebar({
   const dayLabel = useMemo(
     () =>
       getWeekdayLong(
-        weather?.current?.time,
-        weather?.timezone || location.timezone
-      ),
+      weather?.current?.time,
+      weather?.timezone || location.timezone
+  ),
     [weather?.current?.time, weather?.timezone, location.timezone]
   );
 
