@@ -8,6 +8,7 @@ export type LocationData = {
 };
 
 export type WeatherCurrent = {
+  time?: string;
   temperature_2m?: number;
   is_day?: number;
   relative_humidity_2m?: number;
