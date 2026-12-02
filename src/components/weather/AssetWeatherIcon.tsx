@@ -1,15 +1,23 @@
+
 import { memo, useState, useEffect, useCallback } from "react";
 
 import { interpretWeatherCode } from "../../utils/weatherUtils";
 import { FallbackWeatherGraphic } from "./FallbackWeatherGraphic";
 import { ASSET_PATHS } from "../../constants/assets";
 
+type AssetWeatherIconProps = {
+  assetKey: keyof typeof ASSET_PATHS;
+  alt: string;
+  className?: string;
+  imgClassName?: string;
+};
+
 export const AssetWeatherIcon = memo(function AssetWeatherIcon({
   assetKey,
   alt,
   className = "w-16 h-16",
   imgClassName = "",
-}) {
+}: AssetWeatherIconProps) {
   const [useFallback, setUseFallback] = useState(false);
 
   const info = interpretWeatherCode(
