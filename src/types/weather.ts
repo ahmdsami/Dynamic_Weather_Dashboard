@@ -53,7 +53,8 @@ export type AirQualityCurrent = {
 export type AirQualityHourly = {
   time?: string[];
   us_aqi?: number[];
-  european_aqi?: number[];
+  time?: string;
+  european_aqi?: number;
 };
 
 export type AirQualityData = {
