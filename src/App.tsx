@@ -1,4 +1,4 @@
-import { Sidebar } from "./components/layout/Sidebar";
+import { Sidebar } from "./components/Layout/Sidebar";
 import { ForecastSection } from "./components/weather/ForecastSection";
 import { OverviewSection } from "./components/weather/OverviewSection";
 import { BottomSection } from "./components/weather/BottomSection";
