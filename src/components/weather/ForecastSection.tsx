@@ -8,9 +8,10 @@ import {
 } from "../../utils/weatherUtils";
 
 import { AssetWeatherIcon } from "./AssetWeatherIcon";
+import type { WeatherData } from "../../types/weather";
 
 type ForecastSectionProps = {
-  weather: any;
+  weather: WeatherData | null;
   unit: "C" | "F";
   activeTab: "today" | "week";
   onChangeTab: (tab: "today" | "week") => void;
