@@ -7,9 +7,14 @@ import {
   getPressureStatus,
 } from "../../utils/weatherUtils";
 
+import type {
+  WeatherData,
+  AirQualityData,
+} from "../../types/weather";
+
 type OverviewSectionProps = {
-  weather: any;
-  airQuality: any;
+  weather: WeatherData | null;
+  airQuality: AirQualityData | null;
   selectedDayIndex: number;
   loading: boolean;
 };
@@ -28,7 +33,7 @@ export const OverviewSection = memo(function OverviewSection({
     const currentHour = airQuality?.current?.time;
 
     const matchIdx = currentHour
-      ? airQuality.hourly.time.findIndex((t) => t === currentHour)
+      ? airQuality?.hourly?.time?.findIndex((t) => t === currentHour) ?? -1
       : -1;
 
     const picked =
@@ -96,7 +101,6 @@ export const OverviewSection = memo(function OverviewSection({
             {aqiMeta.text}
           </p>
 
-          {/* Subtle AQI gauge badge */}
           <svg
             width="64"
             height="64"
